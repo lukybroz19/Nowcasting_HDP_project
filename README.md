@@ -18,7 +18,7 @@ Bridge model dosahuje přibližně o 15 % nižší chyby predikce než model AR(
 
 ![Predikce ex post](nowcast_graf.png)
 
-Největší odchylky se objevují v letech 2013 a 2017, které časově odpovídají zavedení a ukončení kurzového závazku ČNB. Lze předpokládat, že se tyto události promítly do sentimentu rychleji než do skutečné ekonomické aktivity. Tato hypotéza zatím nebyla ověřena.
+Největší odchylky se objevují v roce 2017, kdy modely výrazně podcenily růst HDP, a v období po pandemii v roce 2021. Rok 2017 časově odpovídá ukončení kurzového závazku ČNB, který se mohl do skutečné aktivity promítnout jinak než do sledovaných ukazatelů. Tato hypotéza zatím nebyla ověřena.
 
 ## Omezení a další postup
 
